@@ -424,10 +424,10 @@ nav .links a:hover{color:var(--mute)}
 <style>
 #contact{background:var(--esp);color:var(--white);text-align:center}
 #contact .cgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-#contact .vid{margin:0;background:var(--taupe);border-radius:34px;padding:8px;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+#contact .vid{margin:0 0 0 clamp(0px,5vw,72px);background:var(--taupe);border-radius:34px;padding:8px;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
 #contact .vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:27px;background:#000}
 #contact .vid figcaption{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--esp);padding:10px 0 4px}
-@media(max-width:760px){#contact .cgrid{grid-template-columns:minmax(0,1fr)}#contact .vid{width:min(100%,280px);justify-self:center}}
+@media(max-width:760px){#contact .cgrid{grid-template-columns:minmax(0,1fr)}#contact .vid{width:min(100%,280px);justify-self:center;margin:0}}
 #contact .k{color:var(--taupe)}
 #contact h2{font-family:"Libre Baskerville",serif;font-weight:400;text-transform:none;font-size:clamp(40px,7vw,84px);margin:0 0 8px}
 #contact .sig{font-size:clamp(40px,6vw,72px);color:var(--pink);line-height:1}
